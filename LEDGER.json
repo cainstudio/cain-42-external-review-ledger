@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.external_review.ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "attestations": [],
+ "count": 0,
+ "meaning": "Every signed external attestation CAIN-42 has received. Count 0 means none has been received.",
+ "requests": [
+  {
+   "date": "2026-11-30",
+   "channel": "public call",
+   "url": "https://cainstudio.online/review-rsi.html",
+   "scope": "RSD-1, SIA-1, SIA-2, SIA-3, SIA-4, RSI-KIT (4/4 clean-copy)"
+  }
+ ],
+ "schema_file": "ATTESTATION_TEMPLATE.json"
+}
