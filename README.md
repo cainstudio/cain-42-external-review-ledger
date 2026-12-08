@@ -4,7 +4,7 @@
 
 The public status of external review, kept as data rather than a footnote.
 
-- **Attestations received: 1**
+- **Attestations received: 1** (Ed25519 signature verified; reviewer independence **not established**)
 - Reviewer: **Amanda** (`Independent Reviewer (1amanda-ctrl)`)
 - Reviewed at: `2026-12-07T18:21:15Z`
 - Result: **PASS**
@@ -28,11 +28,11 @@ cryptography 51.0.0, NumPy 2.5.5) and acknowledged these limitations.
 
 ## The three-tier status (do not collapse these)
 
-- **External Reviewer Attestations Verified: 1** — Amanda (`1amanda-ctrl`),
+- **Signed Scoped Attestations: 1** — Amanda (signature verified; independence not established) (`1amanda-ctrl`),
   Ed25519 public key `yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=`,
   `cain42.external-review.v1` signature verified in
   `cainstudio/cain-42-external-review-ledger`.
-- **Independent Offline Artifact & Statistical Replications: 1** — Full
+- **Signer-Reported Offline Artifact & Statistical Run: 1** (independence unverified) — the signer reports a full
   deterministic recomputation of SHA-256 manifests, Merkle roots, bundle
   Ed25519 signatures, active tamper rejection, and raw experimental statistics
   across `cainstudio/cain-42-algorithmic-rsi-evidence` (`3/3` packaging,
@@ -48,9 +48,28 @@ cryptography 51.0.0, NumPy 2.5.5) and acknowledged these limitations.
 - **Standing Scientific Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL ·
   LEVEL E: NOT ESTABLISHED`.
 
-The middle tier is real work, not a reading exercise: the reviewer executed the
-checks from scratch on an independent `aarch64` environment. It is also not a
-live engine re-run, and it is not a broad real-world benchmark result.
+The middle tier is a **signer-reported** run, not an observed one. The attestation
+says the checks were executed on an `aarch64` Termux environment, but the signed
+record contains no package or upstream commit pins, omits the template's
+`independent_of_cain` / `paid_or_affiliated` / `conflict_of_interest` fields, and
+the `1amanda-ctrl` account's public repositories are forks of `cainstudio`
+repositories. Verified independent replications therefore remain **0**. It is also
+not a live engine re-run, and it is not a broad real-world benchmark result.
+
+## Independence caveat (read before citing the count)
+
+The signature is valid. Independence is **not established**:
+
+- the attestation omits `independent_of_cain`, `paid_or_affiliated` and
+  `conflict_of_interest`, which the published template requires;
+- it contains no package/upstream commit hashes, so the reviewed commits cannot
+  be pinned from the signed record;
+- `1amanda-ctrl` was created on 2026-12-07 and its four public repositories are
+  forks of `cainstudio` repositories; the review kit's commits are authored by
+  `CAIN-42 <noreply@cainstudio.online>`; the 3rd-party-auditor repository is empty.
+
+This is a statement that independence is unproven, not an accusation of bad faith.
+Canonical machine-readable status: `REVIEW_STATUS.json`.
 
 ## Verify it
 

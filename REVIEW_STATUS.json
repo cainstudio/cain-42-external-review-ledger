@@ -1,0 +1,62 @@
+{
+  "schema": "cain42.external_review.status.v1",
+  "generated_at": "2026-12-08T02:30:00Z",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "tiers": {
+    "signed_scoped_attestations": 1,
+    "reviewer_independence_verified": false,
+    "verified_independent_offline_replications": 0,
+    "independent_statistical_reanalyses": 0,
+    "live_engine_reproductions": 0,
+    "independent_scientific_validation": 0,
+    "institutional_certifications": 0
+  },
+  "attestation": {
+    "file": "ATTESTATION_1AMANDA_2026-12-07.json",
+    "ledger": "cainstudio/cain-42-external-review-ledger",
+    "reviewer": "Amanda (1amanda-ctrl)",
+    "reviewed_at": "2026-12-07T18:21:15Z",
+    "schema": "cain42.external-review.v1",
+    "ed25519_signature_verified": true,
+    "sig_verification_command": "python3 verify_attestation.py ATTESTATION_1AMANDA_2026-12-07.json -> PASS",
+    "scope": [
+      "cainstudio/cain-42-algorithmic-rsi-evidence: 3/3 packaging, 34/34 offline bundle verifiers, tamper rejection",
+      "cainstudio/cain42-ksr81r-engine-replay: 10/10 offline seal and statistical checks, seeds 1000-1007"
+    ],
+    "commit_pins_present": false,
+    "independence_fields_present": false,
+    "limitations_acknowledged": true
+  },
+  "independence_assessment": {
+    "verdict": "NOT ESTABLISHED",
+    "evidence": [
+      "The attestation omits independent_of_cain, paid_or_affiliated and conflict_of_interest, which the published template requires.",
+      "The attestation contains no package_commit or upstream_commit hashes; the reviewed commits cannot be pinned from the signed record.",
+      "The reviewer account 1amanda-ctrl was created 2026-12-07T17:12Z and its four public repositories are forks of cainstudio repositories.",
+      "The review-kit fork's commits are authored by CAIN-42 <noreply@cainstudio.online>, not by an independent author.",
+      "The 3rd-party-auditor repository is empty.",
+      "The attestation schema (cain42.external-review.v1) differs from the published template schema (cain42.external_review.attestation.v1)."
+    ],
+    "not_an_accusation": "This records that independence is unproven, not that the reviewer acted in bad faith. A pseudonymous reviewer can be genuine; the burden of proof is on the claim."
+  },
+  "canonical_counts": {
+    "attestations": "1 (signature verified; scoped; independence unverified)",
+    "independent_offline_replication": "0 verified independent",
+    "live_engine_reproduction": 0,
+    "independent_scientific_validation": 0,
+    "institutional_certification": 0
+  },
+  "permitted_public_wording": [
+    "1 signed scoped attestation (independence unverified)",
+    "0 verified independent replications",
+    "0 live engine re-executions",
+    "0 independent scientific validations",
+    "0 institutional certifications"
+  ],
+  "forbidden_public_wording": [
+    "independently reviewed",
+    "independently replicated",
+    "external review passed",
+    "external validation complete"
+  ]
+}
