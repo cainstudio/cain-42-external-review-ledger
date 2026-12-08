@@ -1,9 +1,32 @@
 {
  "schema": "cain42.external_review.ledger.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
- "attestations": [],
- "count": 0,
- "meaning": "Every signed external attestation CAIN-42 has received. Count 0 means none has been received.",
+ "attestations": [
+  {
+   "schema": "cain42.external-review.v1",
+   "reviewer": {
+    "name": "Amanda",
+    "affiliation": "Independent Reviewer (1amanda-ctrl)",
+    "public_key_ed25519": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ="
+   },
+   "reviewed_at": "2026-12-07T18:21:15Z",
+   "scope": [
+    "cainstudio/cain-42-algorithmic-rsi-evidence (3/3 packaging tests, 34/34 standalone offline bundle verifiers, negative tamper rejection)",
+    "cainstudio/cain42-ksr81r-engine-replay (10/10 offline seal & statistical checks across seeds 1000-1007)"
+   ],
+   "commands_run": [
+    "python3 verify_packaging.py && python3 -m unittest discover -s tests",
+    "python3 -I bundles/<bundle>/verify_*_offline.py bundles/<bundle>",
+    "python3 -I verify_ksr84r_offline.py <clean-staging-dir>"
+   ],
+   "result": "PASS",
+   "findings": "All offline SHA-256 manifests, Merkle roots, Ed25519 seals, negative 1-byte tamper-rejection checks, and raw experimental statistical recomputations passed on Termux aarch64 (Python 3.14, cryptography 51.0.0, NumPy 2.5.5). Proprietary core engine module cain.ksr81r.engine remains withheld per black-box verification scope.",
+   "limitations_acknowledged": true,
+   "signature": "eJtdev9VxF3skSe5BL1hJyi5TXIVWAX3jj8t3DJTVuMZaab1QvHtqoX3Wy7OzxWlvMy+2k2alrTlXbW2KiEmAw=="
+  }
+ ],
+ "count": 1,
+ "meaning": "Every signed external attestation CAIN-42 has received. Count 1 means one signed attestation has been received. It is a review of offline artifacts, manifests, seals, tamper rejection and statistical recomputation; it is not an independent re-execution of the withheld engine and not a real-world benchmark result.",
  "requests": [
   {
    "date": "2026-11-30",
@@ -12,5 +35,9 @@
    "scope": "RSD-1, SIA-1, SIA-2, SIA-3, SIA-4, RSI-KIT (4/4 clean-copy)"
   }
  ],
- "schema_file": "ATTESTATION_TEMPLATE.json"
+ "schema_file": "ATTESTATION_TEMPLATE.json",
+ "attestation_files": [
+  "ATTESTATION_1AMANDA_2026-12-07.json"
+ ],
+ "scope_note": "The attestation covers cainstudio/cain-42-algorithmic-rsi-evidence and cainstudio/cain42-ksr81r-engine-replay only. It does not cover KSR-96 or KSR-100, and it does not reproduce any experiment from source."
 }
