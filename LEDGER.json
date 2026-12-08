@@ -204,5 +204,9 @@
   "verdict": "NOT ESTABLISHED",
   "source": "REVIEW_STATUS.json",
   "note": "Signature valid; independence claim unproven. Not an accusation of bad faith."
- }
+ },
+ "status": "CONSISTENT",
+ "active_attestations": 1,
+ "superseded_history": 1,
+ "payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65"
 }
