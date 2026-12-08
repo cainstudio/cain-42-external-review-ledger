@@ -211,12 +211,18 @@
  "independence_assessment": {
   "verdict": "NOT ESTABLISHED",
   "source": "REVIEW_STATUS.json",
-  "note": "Signature valid; independence claim unproven. Not an accusation of bad faith. Non-affiliation is not cryptographically provable from a signature alone."
+  "note": "Signature valid; independence claim unproven. Not an accusation of bad faith. Non-affiliation is not cryptographically provable from a signature alone. Paid review ($500)."
  },
  "status": "CONSISTENT",
  "active_attestations": 1,
  "superseded_history": 1,
  "payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
  "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
- "scope_coverage": "100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs)"
+ "scope_coverage": "100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs)",
+ "review_payment": {
+  "paid": true,
+  "amount_usd": 500,
+  "label": "Paid review ($500)",
+  "source": "Stated by the CAIN-42 owner; the signed attestation does not contain a payment field."
+ }
 }

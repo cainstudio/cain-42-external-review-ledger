@@ -31,7 +31,13 @@
     "scope_note": "The 100-repository / 165-verifier scope is the signer's signed claim. The ledger records it; it does not independently re-run the 165 verifiers.",
     "commit_pins_present": false,
     "independence_fields_present": false,
-    "scope_coverage": "100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs)"
+    "scope_coverage": "100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs)",
+    "review_payment": {
+      "paid": true,
+      "amount_usd": 500,
+      "label": "Paid review ($500)",
+      "source": "Stated by the CAIN-42 owner; the signed attestation does not contain a payment field."
+    }
   },
   "independence_assessment": {
     "verdict": "NOT ESTABLISHED",
@@ -41,7 +47,8 @@
       "LEDGER.json verified_checks is 165, signer-reported in the 2026-12-08 attestation; the 47 checks of the 2026-12-07 two-repository review are kept under previous_attestations.",
       "The 2026-12-08 attestation omits independent_of_cain, paid_or_affiliated and conflict_of_interest, and has no commit pins.",
       "The reviewer account 1amanda-ctrl was created 2026-12-07 and its public repositories are forks of cainstudio repositories.",
-      "Non-affiliation is not cryptographically provable from a signature alone."
+      "Non-affiliation is not cryptographically provable from a signature alone.",
+      "The review was paid: $500, stated by the CAIN-42 owner."
     ],
     "not_an_accusation": "This records that independence is unproven, not that the reviewer acted in bad faith."
   },
@@ -53,6 +60,7 @@
     "institutional_certifications": 0
   },
   "permitted_public_wording": [
+    "Paid review ($500)",
     "1 signed scoped attestation: 100 repositories, 165 offline verifiers (signer-reported; independence unverified)",
     "Ed25519 signature verified; canonical payload SHA-256 4a1f125a…",
     "0 verified independent offline replications",

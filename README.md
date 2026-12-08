@@ -7,7 +7,7 @@ The public status of external review, kept as data rather than a footnote.
 ## Signed attestation — scope expanded
 
 - **Signed attestations recorded: 1** (current), plus the preserved 2026-12-07 original.
-- Reviewer: **Amanda** (`1amanda-ctrl`)
+- Reviewer: **Amanda** (`1amanda-ctrl`) · **Paid review ($500)**
 - Current reviewed_at: **2026-12-08T03:31:00Z**, result **PASS**
 - **Signed scope: 100 public cainstudio repositories; 165 standalone offline verifiers PASSED; 3 private-source/monorepo scripts gated.**
 - Coverage: 100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs).
