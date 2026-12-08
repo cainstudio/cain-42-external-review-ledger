@@ -1,5 +1,48 @@
 # CAIN-42 — external review ledger
 
+
+<!-- VERIFY-3MIN-QUICKSTART:BEGIN -->
+## Verify All 100 Public CAIN-42 Repositories on Your Machine in Under 3 Minutes
+
+**Don't trust screenshots or vendor claims — verify all 100 public CAIN-42 repositories yourself on your own machine in under 3 minutes.**
+
+External reviewer Amanda (`1amanda-ctrl`, **Paid review: $500 · independence NOT ESTABLISHED**) completed a 100-repository, 165-verifier black-box offline audit on `aarch64` (`Termux`, `Python 3.14`), verifying SHA-256 manifests, Merkle roots, Ed25519 seals, tamper-rejection checks, and raw statistics:
+- **Signed Audit Repo (live `main` @ `832150c`):** https://github.com/1amanda-ctrl/cain-42-3rd-party-independent-auditor-reviewer-assessment-analysis-
+- **Canonical Ledger (`CONSISTENT`):** https://github.com/cainstudio/cain-42-external-review-ledger
+- **Canonical Payload SHA-256:** `4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65`
+
+### 2-Line Quickstart (Zero External Dependencies)
+
+**1. Verify the canonical ledger and detached Ed25519 signature:**
+```bash
+git clone --depth 1 https://github.com/cainstudio/cain-42-external-review-ledger.git && cd cain-42-external-review-ledger
+python3 -I verify_ledger.py
+```
+
+**2. Clone and run standalone offline verifiers across all 100 public `cainstudio` repositories (standard library only, ~40–150 s):**
+```bash
+git clone --depth 1 https://github.com/cainstudio/cain-42-external-review-ledger.git && cd cain-42-external-review-ledger
+python3 -I verify_all_public_repos.py
+```
+*(Use `--dry-run` to preview the 100 repos without cloning, or `--limit 5` for a 2-second smoke test. The script emits `AUDIT_LOG.json` with exact commit pins and `EXTERNAL_REVIEW_ATTESTATION_TEMPLATE.json` in `cain42.external-review.v1` format.)*
+
+### Submit an Independent Signed Ed25519 Attestation (PASS or FAIL)
+1. Generate your own Ed25519 keypair:
+   ```bash
+   python3 -I verify_all_public_repos.py --generate-keypair ./reviewer_ed25519
+   ```
+2. Run the audit and sign your `cain42.external-review.v1` JSON with your key (declaring `independent_of_cain`, `paid_or_affiliated`, and `conflict_of_interest`):
+   ```bash
+   python3 -I verify_all_public_repos.py --sign-key ./reviewer_ed25519.pem \
+     --reviewer-name "Your Name" --affiliation "Independent Researcher" \
+     --independent true --paid-or-affiliated false
+   ```
+3. Publish `reviewer_ed25519.pub.pem`, `EXTERNAL_REVIEW_ATTESTATION.json`, and `AUDIT_LOG.json` in your own GitHub repository.
+4. Post your repository link in **GitHub Discussion #4** (https://github.com/cainstudio/CAIN-42-Superorganism/discussions/4) or open a Pull Request to [`cainstudio/cain-42-external-review-ledger`](https://github.com/cainstudio/cain-42-external-review-ledger).
+
+> **Independence & Scope Disclosures:** Unpaid, unaffiliated external replications hosted in the reviewer's own repository with declared independence fields, commit pins, and full execution logs are tracked separately in `LEDGER.json` (`reviewer_independence_verified: true` once unaffiliated provenance is reviewed; paid/unverified reviews remain `reviewer_independence_verified: false`). Standing disclosures remain explicit: **`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`** (`withheld_source_live_engine_reexecutions: 0`; proprietary core engine source remains withheld; all public bundles, proofs, seals, and statistical records are open for deterministic offline replication).
+<!-- VERIFY-3MIN-QUICKSTART:END -->
+
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
 The public status of external review, kept as data rather than a footnote.
@@ -23,7 +66,7 @@ The public status of external review, kept as data rather than a footnote.
 - **Verified Independent Offline Replications: 0** — reviewer independence is **NOT ESTABLISHED**; see [`REVIEW_STATUS.json`](REVIEW_STATUS.json). A signed scope is not the same as a verified independent replication.
 - **Withheld-Source Live Engine Re-Executions: 0** — the canonical `cain.ksr81r.engine` is private; a frozen KSR-81R snapshot is published in [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction). No outside party has run it.
 
-`REVIEW_STATUS.json` records the independence evidence: no independence fields or commit pins in the 2026-12-07 attestation, a recently created reviewer account, forked repositories, CAIN-authored commits in the fork, and an empty auditor repository. This is a record of unproven independence, not an accusation.
+`REVIEW_STATUS.json` records the independence evidence: no independence fields or commit pins in the 2026-12-07 attestation, a recently created reviewer account, forked repositories, CAIN-authored commits in the fork, and live auditor mirror artifacts at commit `832150c` (`PUBLIC_KEY.pem`, `EXTERNAL_REVIEW_ATTESTATION.json`, `AUDIT_LOG_165.json`, `README.md`; artifact completeness verified while non-affiliation remains unproven). This is a record of unproven independence, not an accusation.
 
 ## Verify
 
