@@ -1,9 +1,11 @@
 {
   "schema": "cain42.external_review.status.v1",
-  "generated_at": "2026-12-08T02:30:00Z",
-  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-08T04:45:00Z",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
   "tiers": {
     "signed_scoped_attestations": 1,
+    "signed_scope_repositories": 100,
+    "signed_scope_offline_verifiers": 165,
     "reviewer_independence_verified": false,
     "verified_independent_offline_replications": 0,
     "independent_statistical_reanalyses": 0,
@@ -12,43 +14,44 @@
     "institutional_certifications": 0
   },
   "attestation": {
-    "file": "ATTESTATION_1AMANDA_2026-12-07.json",
-    "ledger": "cainstudio/cain-42-external-review-ledger",
+    "file": "ATTESTATION_1AMANDA_2026-12-08.json",
+    "ledger": "https://github.com/cainstudio/cain-42-external-review-ledger",
     "reviewer": "Amanda (1amanda-ctrl)",
-    "reviewed_at": "2026-12-07T18:21:15Z",
-    "schema": "cain42.external-review.v1",
-    "ed25519_signature_verified": true,
-    "sig_verification_command": "python3 verify_attestation.py ATTESTATION_1AMANDA_2026-12-07.json -> PASS",
-    "scope": [
-      "cainstudio/cain-42-algorithmic-rsi-evidence: 3/3 packaging, 34/34 offline bundle verifiers, tamper rejection",
-      "cainstudio/cain42-ksr81r-engine-replay: 10/10 offline seal and statistical checks, seeds 1000-1007"
-    ],
+    "auditor_mirror": "https://github.com/1amanda-ctrl/cain-42-3rd-party-independent-auditor-reviewer-assessment-analysis-",
+    "reviewed_at": "2026-12-08T03:31:00Z",
+    "ed25519_public_key": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=",
+    "ed25519_signature": "NJJQMJ/LwIN+Tq42PaN+lhjuUqFvNArlJtHwiLfYnfb7ozVq+4I9Js7xI3LSn1+dIfTaE6kj2ndUNqvpbxGYAA==",
+    "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
+    "canonical_hash_note": "Recomputed from the signed payload (signature field removed, sorted compact JSON). It is not stored in LEDGER.json.",
+    "signature_verified": true,
+    "scope_repositories": 100,
+    "scope_offline_verifiers": 165,
+    "scope_note": "The 100-repository / 165-verifier scope is the signer's signed claim. The ledger records it; it does not independently re-run the 165 verifiers.",
     "commit_pins_present": false,
-    "independence_fields_present": false,
-    "limitations_acknowledged": true
+    "independence_fields_present": false
   },
   "independence_assessment": {
     "verdict": "NOT ESTABLISHED",
     "evidence": [
-      "The attestation omits independent_of_cain, paid_or_affiliated and conflict_of_interest, which the published template requires.",
-      "The attestation contains no package_commit or upstream_commit hashes; the reviewed commits cannot be pinned from the signed record.",
-      "The reviewer account 1amanda-ctrl was created 2026-12-07T17:12Z and its four public repositories are forks of cainstudio repositories.",
-      "The review-kit fork's commits are authored by CAIN-42 <noreply@cainstudio.online>, not by an independent author.",
-      "The 3rd-party-auditor repository is empty.",
-      "The attestation schema (cain42.external-review.v1) differs from the published template schema (cain42.external_review.attestation.v1)."
+      "LEDGER.json reviewer_independence_verified = false",
+      "The auditor repository is size 0 and contains only PUBLIC_KEY.pem; it has no report, logs, or 165-verifier transcript.",
+      "LEDGER.json verified_checks remains 47 from the 2026-12-07 two-repository review, not 165.",
+      "The 2026-12-08 attestation omits independent_of_cain, paid_or_affiliated and conflict_of_interest, and has no commit pins.",
+      "The reviewer account 1amanda-ctrl was created 2026-12-07 and its public repositories are forks of cainstudio repositories."
     ],
-    "not_an_accusation": "This records that independence is unproven, not that the reviewer acted in bad faith. A pseudonymous reviewer can be genuine; the burden of proof is on the claim."
+    "not_an_accusation": "This records that independence is unproven, not that the reviewer acted in bad faith."
   },
   "canonical_counts": {
-    "attestations": "1 (signature verified; scoped; independence unverified)",
-    "independent_offline_replication": "0 verified independent",
-    "live_engine_reproduction": 0,
+    "attestations": "1 signed scoped attestation (100 repositories / 165 offline verifiers, signer-reported; signature verified)",
+    "verified_independent_offline_replications": 0,
+    "live_engine_reproductions": 0,
     "independent_scientific_validation": 0,
-    "institutional_certification": 0
+    "institutional_certifications": 0
   },
   "permitted_public_wording": [
-    "1 signed scoped attestation (independence unverified)",
-    "0 verified independent replications",
+    "1 signed scoped attestation: 100 repositories, 165 offline verifiers (signer-reported; independence unverified)",
+    "Ed25519 signature verified; canonical payload SHA-256 4a1f125a…",
+    "0 verified independent offline replications",
     "0 live engine re-executions",
     "0 independent scientific validations",
     "0 institutional certifications"
@@ -56,22 +59,8 @@
   "forbidden_public_wording": [
     "independently reviewed",
     "independently replicated",
+    "independently verified external audit",
     "external review passed",
     "external validation complete"
-  ],
-  "reproduction_package_ksr81r": {
-    "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
-    "published_utc": "2026-12-08",
-    "status": "published; invitation open; no external result",
-    "frozen_engine_published": true,
-    "counted_as_independent": false,
-    "independent_live_engine_reproductions": 0,
-    "independent_scientific_replications": 0,
-    "internal_packaging_test": {
-      "verdict": "REPRODUCED",
-      "primary_claims": "14/14",
-      "deterministic_arm_mismatches": 0,
-      "not_independent": true
-    }
-  }
+  ]
 }
