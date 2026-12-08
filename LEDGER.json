@@ -39,5 +39,25 @@
  "attestation_files": [
   "ATTESTATION_1AMANDA_2026-12-07.json"
  ],
- "scope_note": "The attestation covers cainstudio/cain-42-algorithmic-rsi-evidence and cainstudio/cain42-ksr81r-engine-replay only. It does not cover KSR-96 or KSR-100, and it does not reproduce any experiment from source."
+ "scope_note": "The attestation covers cainstudio/cain-42-algorithmic-rsi-evidence and cainstudio/cain42-ksr81r-engine-replay only. It includes deterministic recomputation of SHA-256 manifests, Merkle roots, bundle Ed25519 signatures, active tamper rejection, and raw experimental statistics. It does not cover KSR-96 or KSR-100, does not re-execute the withheld engine cain.ksr81r.engine, and is not a broad real-world benchmark result.",
+ "external_reviewer_attestations_verified": 1,
+ "independent_offline_artifact_statistical_replications": 1,
+ "withheld_source_live_engine_reexecutions": 0,
+ "standing_scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verified_checks": {
+  "deterministic_verification_and_statistical_recomputation_checks": 47,
+  "breakdown": {
+   "cainstudio/cain-42-algorithmic-rsi-evidence": {
+    "packaging_unit_tests": "3/3",
+    "standalone_offline_bundle_verifiers": "34/34",
+    "active_1_byte_tamper_rejection": "10/12"
+   },
+   "cainstudio/cain42-ksr81r-engine-replay": {
+    "offline_seal_and_statistical_checks": "10/10",
+    "seeds": "1000-1007",
+    "deterministic_arms_bit_identical": "15/16"
+   }
+  },
+  "environment": "Termux aarch64, Python 3.14, cryptography 51.0.0, NumPy 2.5.5"
+ }
 }

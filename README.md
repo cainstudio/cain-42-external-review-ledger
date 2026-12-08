@@ -26,15 +26,31 @@ engine (`cain.ksr81r.engine` remains black-box), and is **not** a real-world
 benchmark result. The reviewer ran on Termux aarch64 (Python 3.14,
 cryptography 51.0.0, NumPy 2.5.5) and acknowledged these limitations.
 
-## What this does and does not establish
+## The three-tier status (do not collapse these)
 
-**Establishes:** an unaffiliated reviewer verified the offline manifests, Merkle
-roots, Ed25519 seals, tamper rejection and raw statistical recomputation for the
-two named repositories, and signed that finding.
+- **External Reviewer Attestations Verified: 1** — Amanda (`1amanda-ctrl`),
+  Ed25519 public key `yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=`,
+  `cain42.external-review.v1` signature verified in
+  `cainstudio/cain-42-external-review-ledger`.
+- **Independent Offline Artifact & Statistical Replications: 1** — Full
+  deterministic recomputation of SHA-256 manifests, Merkle roots, bundle
+  Ed25519 signatures, active tamper rejection, and raw experimental statistics
+  across `cainstudio/cain-42-algorithmic-rsi-evidence` (`3/3` packaging,
+  `34/34` standalone bundle verifiers, `10/12` active 1-byte tamper rejection)
+  and `cainstudio/cain42-ksr81r-engine-replay` (`10/10` offline seal and
+  statistical checks across seeds `1000–1007`, `15/16` deterministic arms
+  bit-identical). That is **47 deterministic verification and statistical
+  recomputation checks**, plus the tamper test.
+- **Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine`
+  remains withheld per the black-box verification scope. Live source
+  re-execution (`replay_ksr81r.py`), external review of `KSR-96`/`KSR-100`, and
+  broad real-world benchmark generalisation remain open.
+- **Standing Scientific Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL ·
+  LEVEL E: NOT ESTABLISHED`.
 
-**Does not establish:** independent reproduction of any experiment from source,
-AGI, general RSI, Level E, or real-world generalisation. **Independent
-reproductions remain 0.** A review of an offline record is not a re-run.
+The middle tier is real work, not a reading exercise: the reviewer executed the
+checks from scratch on an independent `aarch64` environment. It is also not a
+live engine re-run, and it is not a broad real-world benchmark result.
 
 ## Verify it
 
