@@ -1,0 +1,48 @@
+{
+  "schema": "cain42.external_review.reproduction_package.v1",
+  "experiment_id": "KSR-81R",
+  "published_utc": "2026-12-08",
+  "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
+  "invitation_issue": "https://github.com/cainstudio/cain-43-independent-reproduction/issues/1",
+  "purpose": "Standalone, hash-pinned kit that lets an unaffiliated researcher execute the frozen KSR-81R engine and independently adjudicate the sealed result.",
+  "contents": {
+    "frozen_engine": "cain/ksr81r/ (7 files, SHA-256 pinned in spec/ENGINE_SHA256.json)",
+    "sealed_reference_record": "data/sealed/ (40 raw seeds, original MANIFEST.sha256, Merkle root b1b436f1..., OMEGA-000002034)",
+    "experiment_spec": "spec/EXPERIMENT_SPEC.json (14 preregistered claims, effect floors, Holm, tolerances)",
+    "independent_evaluator": "evaluator/independent_evaluator.py (no engine import; own paired-t/CI/Holm)",
+    "adversarial_suite": "evaluator/adversarial_tests.py (11 rejection cases)",
+    "attestation": "attestation/ (researcher signs with their own Ed25519 key; CAIN verifier rejects known CAIN keys)",
+    "install_docs": ["Linux x86_64", "Linux ARM64", "Android Termux", "clean container"]
+  },
+  "compute": {
+    "wall_time_4_workers": "6-12 minutes",
+    "wall_time_1_worker": "22-30 minutes",
+    "network_required": false,
+    "api_keys_required": false,
+    "model_weights_required": false,
+    "cost_usd": 0
+  },
+  "internal_packaging_test": {
+    "date": "2026-12-08",
+    "classification": "INTERNAL — NOT INDEPENDENT",
+    "verdict": "REPRODUCED",
+    "primary_claims": "14/14",
+    "structural_claims": "2/2",
+    "deterministic_arm_mismatches": 0,
+    "disclosed_secondary_control_deviations": 6,
+    "wall_s": 371.9,
+    "counted_as_independent": false,
+    "report": "https://github.com/cainstudio/cain-43-independent-reproduction/blob/main/results/INTERNAL_CLEAN_ROOM_TEST.md"
+  },
+  "counters_after_publication": {
+    "external_review_attestations": 1,
+    "external_review_independence_verified": false,
+    "verified_independent_offline_artifact_verifications": 0,
+    "signer_reported_offline_artifact_verifications_scoped": 1,
+    "verified_independent_statistical_reanalyses": 0,
+    "signer_reported_statistical_reanalyses_scoped": 1,
+    "independent_live_engine_reproductions": 0,
+    "independent_scientific_replications": 0
+  },
+  "status_note": "Publishing a package, opening an invitation, or running an internal test does not increment any independent counter. A live reproduction requires an identifiable unaffiliated researcher, their own environment, raw output, independent scoring, documented deviations, and a detached signature made with their own key."
+}

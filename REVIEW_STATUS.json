@@ -1,7 +1,7 @@
 {
   "schema": "cain42.external_review.status.v1",
   "generated_at": "2026-12-08T02:30:00Z",
-  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
   "tiers": {
     "signed_scoped_attestations": 1,
     "reviewer_independence_verified": false,
@@ -58,5 +58,20 @@
     "independently replicated",
     "external review passed",
     "external validation complete"
-  ]
+  ],
+  "reproduction_package_ksr81r": {
+    "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
+    "published_utc": "2026-12-08",
+    "status": "published; invitation open; no external result",
+    "frozen_engine_published": true,
+    "counted_as_independent": false,
+    "independent_live_engine_reproductions": 0,
+    "independent_scientific_replications": 0,
+    "internal_packaging_test": {
+      "verdict": "REPRODUCED",
+      "primary_claims": "14/14",
+      "deterministic_arm_mismatches": 0,
+      "not_independent": true
+    }
+  }
 }
