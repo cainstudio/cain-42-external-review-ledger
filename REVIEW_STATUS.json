@@ -11,7 +11,9 @@
     "independent_statistical_reanalyses": 0,
     "live_engine_reproductions": 0,
     "independent_scientific_validation": 0,
-    "institutional_certifications": 0
+    "institutional_certifications": 0,
+    "external_reviewer_attestations_verified": 1,
+    "verified_checks": 165
   },
   "attestation": {
     "file": "ATTESTATION_1AMANDA_2026-12-08.json",
@@ -22,22 +24,24 @@
     "ed25519_public_key": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=",
     "ed25519_signature": "NJJQMJ/LwIN+Tq42PaN+lhjuUqFvNArlJtHwiLfYnfb7ozVq+4I9Js7xI3LSn1+dIfTaE6kj2ndUNqvpbxGYAA==",
     "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
-    "canonical_hash_note": "Recomputed from the signed payload (signature field removed, sorted compact JSON). It is not stored in LEDGER.json.",
+    "canonical_hash_note": "Recomputed from the signed payload (signature field removed, sorted compact JSON) and recorded in LEDGER.json.",
     "signature_verified": true,
     "scope_repositories": 100,
     "scope_offline_verifiers": 165,
     "scope_note": "The 100-repository / 165-verifier scope is the signer's signed claim. The ledger records it; it does not independently re-run the 165 verifiers.",
     "commit_pins_present": false,
-    "independence_fields_present": false
+    "independence_fields_present": false,
+    "scope_coverage": "100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs)"
   },
   "independence_assessment": {
     "verdict": "NOT ESTABLISHED",
     "evidence": [
       "LEDGER.json reviewer_independence_verified = false",
       "The auditor repository is size 0 and contains only PUBLIC_KEY.pem; it has no report, logs, or 165-verifier transcript.",
-      "LEDGER.json verified_checks remains 47 from the 2026-12-07 two-repository review, not 165.",
+      "LEDGER.json verified_checks is 165, signer-reported in the 2026-12-08 attestation; the 47 checks of the 2026-12-07 two-repository review are kept under previous_attestations.",
       "The 2026-12-08 attestation omits independent_of_cain, paid_or_affiliated and conflict_of_interest, and has no commit pins.",
-      "The reviewer account 1amanda-ctrl was created 2026-12-07 and its public repositories are forks of cainstudio repositories."
+      "The reviewer account 1amanda-ctrl was created 2026-12-07 and its public repositories are forks of cainstudio repositories.",
+      "Non-affiliation is not cryptographically provable from a signature alone."
     ],
     "not_an_accusation": "This records that independence is unproven, not that the reviewer acted in bad faith."
   },
@@ -62,5 +66,6 @@
     "independently verified external audit",
     "external review passed",
     "external validation complete"
-  ]
+  ],
+  "engine_note": "The canonical cain.ksr81r.engine is private; a frozen KSR-81R snapshot is published in cainstudio/cain-43-independent-reproduction. Withheld-source live re-executions: 0."
 }

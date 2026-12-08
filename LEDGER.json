@@ -160,26 +160,18 @@
   "ATTESTATION_1AMANDA_2026-12-08.json",
   "ATTESTATION_1AMANDA_2026-12-07.json"
  ],
- "scope_note": "Signed scope: 100 public repositories and 165 offline verifiers PASSED, including the two repositories in the 2026-12-07 document. Independence is unverified; see REVIEW_STATUS.json for the evidence. cain.ksr81r.engine remains withheld; live engine re-executions remain 0. AGI/RSI/Level E status unchanged.",
+ "scope_note": "Signed scope: 100 public repositories and 165 offline verifiers PASSED. Coverage: 100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs). It includes cain-42-algorithmic-rsi-evidence; cain42-ksr81r-engine-replay is covered only by the 2026-12-07 document. Independence is unverified; see REVIEW_STATUS.json. The canonical cain.ksr81r.engine is private; a frozen KSR-81R snapshot is published in cainstudio/cain-43-independent-reproduction. Withheld-source live re-executions: 0. AGI/RSI/Level E status unchanged.",
  "external_reviewer_attestations_verified": 1,
  "independent_offline_artifact_statistical_replications": 0,
  "withheld_source_live_engine_reexecutions": 0,
  "standing_scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "verified_checks": {
-  "deterministic_verification_and_statistical_recomputation_checks": 47,
-  "breakdown": {
-   "cainstudio/cain-42-algorithmic-rsi-evidence": {
-    "packaging_unit_tests": "3/3",
-    "standalone_offline_bundle_verifiers": "34/34",
-    "active_1_byte_tamper_rejection": "10/12"
-   },
-   "cainstudio/cain42-ksr81r-engine-replay": {
-    "offline_seal_and_statistical_checks": "10/10",
-    "seeds": "1000-1007",
-    "deterministic_arms_bit_identical": "15/16"
-   }
-  },
-  "environment": "Termux aarch64, Python 3.14, cryptography 51.0.0, NumPy 2.5.5"
+  "standalone_offline_verifiers_passed": 165,
+  "repositories": 100,
+  "private_scripts_gated": 3,
+  "attestation": "ATTESTATION_1AMANDA_2026-12-08.json",
+  "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
+  "basis": "Signer-reported in the signed attestation. The signature, the payload hash and the per-repository sum (165) were checked; the 165 runs were not repeated by the ledger."
  },
  "previous_attestations": [
   {
@@ -190,7 +182,23 @@
     "cainstudio/cain-42-algorithmic-rsi-evidence (3/3 packaging tests, 34/34 standalone offline bundle verifiers, negative tamper rejection)",
     "cainstudio/cain42-ksr81r-engine-replay (10/10 offline seal & statistical checks across seeds 1000-1007)"
    ],
-   "note": "Original scoped attestation, preserved unmodified; superseded in the current ledger by the 2026-12-08 expanded attestation."
+   "note": "Original scoped attestation, preserved unmodified; superseded in the current ledger by the 2026-12-08 expanded attestation.",
+   "verified_checks": {
+    "deterministic_verification_and_statistical_recomputation_checks": 47,
+    "breakdown": {
+     "cainstudio/cain-42-algorithmic-rsi-evidence": {
+      "packaging_unit_tests": "3/3",
+      "standalone_offline_bundle_verifiers": "34/34",
+      "active_1_byte_tamper_rejection": "10/12"
+     },
+     "cainstudio/cain42-ksr81r-engine-replay": {
+      "offline_seal_and_statistical_checks": "10/10",
+      "seeds": "1000-1007",
+      "deterministic_arms_bit_identical": "15/16"
+     }
+    },
+    "environment": "Termux aarch64, Python 3.14, cryptography 51.0.0, NumPy 2.5.5"
+   }
   }
  ],
  "reviewer_independence_verified": false,
@@ -203,10 +211,12 @@
  "independence_assessment": {
   "verdict": "NOT ESTABLISHED",
   "source": "REVIEW_STATUS.json",
-  "note": "Signature valid; independence claim unproven. Not an accusation of bad faith."
+  "note": "Signature valid; independence claim unproven. Not an accusation of bad faith. Non-affiliation is not cryptographically provable from a signature alone."
  },
  "status": "CONSISTENT",
  "active_attestations": 1,
  "superseded_history": 1,
- "payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65"
+ "payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
+ "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
+ "scope_coverage": "100 of the 880 public cainstudio repositories listed on 2026-12-08 (the first 100 alphabetically, cain-42-a75-001 to cain-42-audit-docs)"
 }
