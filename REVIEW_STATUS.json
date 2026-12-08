@@ -1,6 +1,6 @@
 {
   "schema": "cain42.external_review.status.v1",
-  "generated_at": "2026-12-08T04:45:00Z",
+  "generated_at": "2026-12-08T04:08:00Z",
   "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
   "tiers": {
     "signed_scoped_attestations": 1,
@@ -37,13 +37,22 @@
       "amount_usd": 500,
       "label": "Paid review ($500)",
       "source": "Stated by the CAIN-42 owner; the signed attestation does not contain a payment field."
-    }
+    },
+    "auditor_mirror_commit": "832150c",
+    "auditor_mirror_artifacts": [
+      "PUBLIC_KEY.pem",
+      "EXTERNAL_REVIEW_ATTESTATION.json",
+      "AUDIT_LOG_165.json",
+      "README.md"
+    ],
+    "audit_log_165_sha256": "9e97616ce49a17c9281315575e640f9b186e4ac8f797cca12df2f17380631108",
+    "audit_log_165_entries_passed": 165
   },
   "independence_assessment": {
     "verdict": "NOT ESTABLISHED",
     "evidence": [
       "LEDGER.json reviewer_independence_verified = false",
-      "The auditor repository is size 0 and contains only PUBLIC_KEY.pem; it has no report, logs, or 165-verifier transcript.",
+      "The auditor repository (commit 832150c) now contains PUBLIC_KEY.pem, EXTERNAL_REVIEW_ATTESTATION.json (canonical SHA-256 4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65), AUDIT_LOG_165.json (165/165 PASS entries, SHA-256 9e97616ce49a17c9281315575e640f9b186e4ac8f797cca12df2f17380631108), and README.md; artifact completeness is verified, while non-affiliation remains unproven.",
       "LEDGER.json verified_checks is 165, signer-reported in the 2026-12-08 attestation; the 47 checks of the 2026-12-07 two-repository review are kept under previous_attestations.",
       "The 2026-12-08 attestation omits independent_of_cain, paid_or_affiliated and conflict_of_interest, and has no commit pins.",
       "The reviewer account 1amanda-ctrl was created 2026-12-07 and its public repositories are forks of cainstudio repositories.",

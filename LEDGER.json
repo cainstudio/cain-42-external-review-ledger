@@ -1,6 +1,6 @@
 {
  "schema": "cain42.external_review.ledger.v1",
- "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
  "attestations": [
   {
    "schema": "cain42.external-review.v1",
@@ -164,14 +164,16 @@
  "external_reviewer_attestations_verified": 1,
  "independent_offline_artifact_statistical_replications": 0,
  "withheld_source_live_engine_reexecutions": 0,
- "standing_scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "standing_scientific_status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
  "verified_checks": {
   "standalone_offline_verifiers_passed": 165,
   "repositories": 100,
   "private_scripts_gated": 3,
   "attestation": "ATTESTATION_1AMANDA_2026-12-08.json",
   "canonical_payload_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
-  "basis": "Signer-reported in the signed attestation. The signature, the payload hash and the per-repository sum (165) were checked; the 165 runs were not repeated by the ledger."
+  "basis": "Signer-reported in the signed attestation. The signature, the payload hash and the per-repository sum (165) were checked; the 165 runs were not repeated by the ledger.",
+  "audit_log_165_sha256": "9e97616ce49a17c9281315575e640f9b186e4ac8f797cca12df2f17380631108",
+  "auditor_mirror_commit": "832150c"
  },
  "previous_attestations": [
   {
@@ -224,5 +226,7 @@
   "amount_usd": 500,
   "label": "Paid review ($500)",
   "source": "Stated by the CAIN-42 owner; the signed attestation does not contain a payment field."
- }
+ },
+ "auditor_mirror_commit": "832150c",
+ "audit_log_165_sha256": "9e97616ce49a17c9281315575e640f9b186e4ac8f797cca12df2f17380631108"
 }
