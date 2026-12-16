@@ -63,7 +63,7 @@ The public status of external review, kept as data rather than a footnote.
 
 - **External Reviewer Attestations Verified: 1** — signature valid for the 2026-12-08 document.
 - **Signed Offline Artifact & Statistical Replication: 1** — the signed scope claims 100 repositories and 165 offline verifiers PASSED. **Verified offline checks recorded: 165** (signer-reported).
-- **Verified Independent Offline Replications: 0** — reviewer independence is **NOT ESTABLISHED**; see [`REVIEW_STATUS.json`](REVIEW_STATUS.json). A signed scope is not the same as a verified independent replication.
+- **Reviewer independence (2026-12-08 review):** this is **NOT ESTABLISHED**; see [`REVIEW_STATUS.json`](REVIEW_STATUS.json). A signed scope is not the same as a verified independent replication.
 - **Withheld-Source Live Engine Re-Executions: 0** — the canonical `cain.ksr81r.engine` is private; a frozen KSR-81R snapshot is published in [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction).
 - **Signed External Runs of the Frozen KSR-81R Engine: 1** — [Darla Brown](https://zenodo.org/records/25246277), 15 December 2026 ([record](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown)). The signature is valid; the logs and raw output are not public yet, and non-affiliation is self-declared. Added 16 December 2026.
 
