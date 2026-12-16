@@ -75,7 +75,8 @@
     "0 verified independent offline replications",
     "0 live engine re-executions",
     "0 independent scientific validations",
-    "0 institutional certifications"
+    "0 institutional certifications",
+    "1 signed and published external reproduction of the frozen KSR-81R engine (Darla Brown; run output not public yet)"
   ],
   "forbidden_public_wording": [
     "independently reviewed",
@@ -84,5 +85,19 @@
     "external review passed",
     "external validation complete"
   ],
-  "engine_note": "The canonical cain.ksr81r.engine is private; a frozen KSR-81R snapshot is published in cainstudio/cain-43-independent-reproduction. Withheld-source live re-executions: 0."
+  "engine_note": "The canonical cain.ksr81r.engine is private; a frozen KSR-81R snapshot is published in cainstudio/cain-43-independent-reproduction. Withheld-source live re-executions: 0.",
+  "frozen_engine_reproductions": {
+    "signed_and_published": 1,
+    "fully_checkable": 0,
+    "study": "KSR-81R",
+    "reproducer": "Darla Brown",
+    "published": "2026-12-15",
+    "zenodo": "https://zenodo.org/records/25246277",
+    "record": "https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown",
+    "signature_verified": true,
+    "independence": "self-declared unaffiliated",
+    "missing": "run logs, raw per-seed output and termux_patch.diff are not public yet",
+    "added": "2026-12-16",
+    "note": "Separate from the counts above, which cover the paid 2026-12-08 review and the private engine."
+  }
 }
