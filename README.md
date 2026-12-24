@@ -1,5 +1,7 @@
 # CAIN-42 — external review ledger
 
+> **On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** The certificates cover the audited releases, not this repository. The library and overall certificates are not granted yet. [Result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md)
+
 
 <!-- VERIFY-3MIN-QUICKSTART:BEGIN -->
 ## Verify All 100 Public CAIN-42 Repositories on Your Machine in Under 3 Minutes
