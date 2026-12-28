@@ -1,6 +1,6 @@
 # CAIN-42 — external review ledger
 
-> **CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established. The certificates cover the audited releases, not this repository. [Result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_11.md)
+> **CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and Darla Brown, have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established. The certificates cover the audited releases, not this repository. Result and limits
 
 
 <!-- VERIFY-3MIN-QUICKSTART:BEGIN -->
@@ -66,8 +66,8 @@ The public status of external review, kept as data rather than a footnote.
 - **External Reviewer Attestations Verified: 1** — signature valid for the 2026-12-08 document.
 - **Signed Offline Artifact & Statistical Replication: 1** — the signed scope claims 100 repositories and 165 offline verifiers PASSED. **Verified offline checks recorded: 165** (signer-reported).
 - **Reviewer independence (2026-12-08 review):** this is **NOT ESTABLISHED**; see [`REVIEW_STATUS.json`](REVIEW_STATUS.json). A signed scope is not the same as a verified independent replication.
-- **Withheld-source live engine: not rerun externally** — the canonical `cain.ksr81r.engine` is private; a frozen KSR-81R snapshot is published in [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction).
-- **Signed External Runs of the Frozen KSR-81R Engine: 1** — [Darla Brown](https://zenodo.org/records/25246277), 15 December 2026 ([record](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown)). The signature is valid; the logs and raw output are not public yet, and non-affiliation is self-declared. Added 16 December 2026.
+- **Withheld-source live engine: not rerun externally** — the canonical `cain.ksr81r.engine` is private; a frozen KSR-81R snapshot is published in cain-43-independent-reproduction.
+- **Signed External Runs of the Frozen KSR-81R Engine: 1** — [Darla Brown](https://zenodo.org/records/25246277), 15 December 2026 (record). The signature is valid; the logs and raw output are not public yet, and non-affiliation is self-declared. Added 16 December 2026.
 
 `REVIEW_STATUS.json` records the independence evidence: no independence fields or commit pins in the 2026-12-07 attestation, a recently created reviewer account, forked repositories, CAIN-authored commits in the fork, and live auditor mirror artifacts at commit `832150c` (`PUBLIC_KEY.pem`, `EXTERNAL_REVIEW_ATTESTATION.json`, `AUDIT_LOG_165.json`, `README.md`; artifact completeness verified while non-affiliation remains unproven). This is a record of unproven independence, not an accusation.
 
